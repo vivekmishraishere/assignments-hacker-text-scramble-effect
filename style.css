@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background: rgb(0, 0, 0);
+}
+
+#box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    flex-direction: column;
+    gap: 3px;
+}
+
+h1{
+    color: green;
+    font-family: monospace;
+
+}
+
+p{
+    color: rgb(198, 198, 198);
+}
+
